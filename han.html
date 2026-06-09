@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uganda Restaurant Management System</title>
+
+    <link rel="stylesheet" href="style.css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>UGANDA RESTAURANT MANAGEMENT SYSTEM</h1>
+    <p>Food Ordering & Billing Platform</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Customer Information</h2>
+        <input type="text" id="customerName" placeholder="Enter Customer Name">
+    </div>
+
+    <div class="card">
+        <h2>Restaurant Menu</h2>
+
+        <div class="menu-grid">
+
+            <div class="menu-item">
+                <h3>Rolex</h3>
+                <p class="price">UGX 5,000</p>
+                <button onclick="addOrder('Rolex',5000)">Add Order</button>
+            </div>
+
+            <div class="menu-item">
+                <h3>Chicken & Chips</h3>
+                <p class="price">UGX 15,000</p>
+                <button onclick="addOrder('Chicken & Chips',15000)">Add Order</button>
+            </div>
+
+            <div class="menu-item">
+                <h3>Pilau</h3>
+                <p class="price">UGX 10,000</p>
+                <button onclick="addOrder('Pilau',10000)">Add Order</button>
+            </div>
+
+            <div class="menu-item">
+                <h3>Matooke & Beef</h3>
+                <p class="price">UGX 12,000</p>
+                <button onclick="addOrder('Matooke & Beef',12000)">Add Order</button>
+            </div>
+
+            <div class="menu-item">
+                <h3>Rice & Beans</h3>
+                <p class="price">UGX 8,000</p>
+                <button onclick="addOrder('Rice & Beans',8000)">Add Order</button>
+            </div>
+
+            <div class="menu-item">
+                <h3>Soda</h3>
+                <p class="price">UGX 2,000</p>
+                <button onclick="addOrder('Soda',2000)">Add Order</button>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Current Order</h2>
+
+        <ul id="orderList" class="order-list"></ul>
+
+        <div class="total">
+            Total: UGX <span id="total">0</span>
+        </div>
+
+        <div class="action-buttons">
+            <button onclick="generateReceipt()">Generate Receipt</button>
+            <button onclick="clearOrder()">Clear Order</button>
+        </div>
+
+        <div id="receipt" class="receipt"></div>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
